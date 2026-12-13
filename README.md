@@ -12,19 +12,19 @@
 
 **Working Principle**
 
--> Five IMU sensors capture finger movement and orientation.
--> TCA9548A enables communication with multiple IMU sensors sharing the same I²C address.
--> Arduino UNO reads and processes the sensor data.
--> Processed movement values are mapped to servo motor positions.
+- Five IMU sensors capture finger movement and orientation.
+- TCA9548A enables communication with multiple IMU sensors sharing the same I²C address.
+- Arduino UNO reads and processes the sensor data.
+- Processed movement values are mapped to servo motor positions.
 -> Five servo motors control the corresponding fingers of the bionic hand.
 
 **Technologies Used**
 
--> Embedded C/C++
--> Arduino UNO
--> I²C Communication
--> IMU Sensor Interfacing
--> Servo Motor Control
+- Embedded C/C++
+- Arduino UNO
+- I²C Communication
+- IMU Sensor Interfacing
+- Servo Motor Control
 
 Repository Contents
 
