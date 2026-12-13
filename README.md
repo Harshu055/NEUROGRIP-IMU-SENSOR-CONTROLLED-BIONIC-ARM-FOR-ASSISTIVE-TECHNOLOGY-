@@ -5,10 +5,10 @@
 
 **Hardware Components**
 
--> Arduino UNO
--> 5 × HW-013 IMU Sensors (MPU6050-based)
--> TCA9548A I²C Multiplexer
--> 5 × SG90 Servo Motors
+- Arduino UNO
+- 5 × HW-013 IMU Sensors
+- TCA9548A I²C Multiplexer
+- 5 × SG90 Servo Motors
 
 **Working Principle**
 
