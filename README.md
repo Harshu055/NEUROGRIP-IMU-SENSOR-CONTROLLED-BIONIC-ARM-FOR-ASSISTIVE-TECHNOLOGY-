@@ -20,7 +20,7 @@
 
 **Technologies Used**
 
-- Embedded C/C++
+- Embedded C
 - Arduino UNO
 - I²C Communication
 - IMU Sensor Interfacing
